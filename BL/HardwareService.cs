@@ -21,7 +21,7 @@ namespace BL
 
         public float? GetGpuLoad()
         {
-            return _hardwareRepository.GetGpuLoad();
+            return _hardwareRepository.GetGpuLoad();//Er
         }
 
         public float? GetRamLoad()
